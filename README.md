@@ -112,6 +112,7 @@ A curated collection of my LeetCode solutions in Java, documenting my journey to
 | [3658-gcd-of-odd-and-even-sums](https://github.com/maneshrava/leetcode-solutions/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/maneshrava/leetcode-solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3870-count-commas-in-range](https://github.com/maneshrava/leetcode-solutions/tree/master/3870-count-commas-in-range) |
+| [3894-traffic-signal-color](https://github.com/maneshrava/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -122,6 +123,7 @@ A curated collection of my LeetCode solutions in Java, documenting my journey to
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/maneshrava/leetcode-solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/maneshrava/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/maneshrava/leetcode-solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/maneshrava/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 | [3925-concatenate-array-with-reverse](https://github.com/maneshrava/leetcode-solutions/tree/master/3925-concatenate-array-with-reverse) |
 ## Number Theory
 |  |
@@ -183,6 +185,7 @@ A curated collection of my LeetCode solutions in Java, documenting my journey to
 | [0657-robot-return-to-origin](https://github.com/maneshrava/leetcode-solutions/tree/master/0657-robot-return-to-origin) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/maneshrava/leetcode-solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/maneshrava/leetcode-solutions/tree/master/3120-count-the-number-of-special-characters-i) |
+| [3894-traffic-signal-color](https://github.com/maneshrava/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Database
 |  |
 | ------- |
