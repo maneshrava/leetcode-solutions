@@ -174,6 +174,7 @@ A curated collection of my LeetCode solutions in Java, documenting my journey to
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/maneshrava/leetcode-solutions/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/maneshrava/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/maneshrava/leetcode-solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0043-multiply-strings](https://github.com/maneshrava/leetcode-solutions/tree/master/0043-multiply-strings) |
 | [0125-valid-palindrome](https://github.com/maneshrava/leetcode-solutions/tree/master/0125-valid-palindrome) |
@@ -270,9 +271,14 @@ A curated collection of my LeetCode solutions in Java, documenting my journey to
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/maneshrava/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [2104-sum-of-subarray-ranges](https://github.com/maneshrava/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/maneshrava/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/maneshrava/leetcode-solutions/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
